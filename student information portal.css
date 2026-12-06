@@ -1,0 +1,22 @@
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+  body{background:#f4f6f8;color:#333}
+  header{background:#2b3a67;color:white;padding:20px;text-align:center}
+  header h1{font-size:28px}
+  header p{margin-top:5px;color:#d1d8ff}
+  nav{background:white;padding:12px;text-align:center;box-shadow:0 2px 5px rgba(0,0,0,0.1)}
+  nav a{margin:0 15px;text-decoration:none;color:#2b3a67;font-weight:bold}
+  .container{max-width:1000px;margin:20px auto;padding:0 15px}
+  .card{background:white;padding:20px;border-radius:10px;margin-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+  .card h2{color:#2b3a67;margin-bottom:12px}
+  .flex{display:flex;gap:20px;flex-wrap:wrap}
+  .box{flex:1;min-width:200px;background:#eef1ff;padding:15px;border-radius:8px;text-align:center}
+  .box h3{font-size:28px;color:#2b3a67}
+  input,select{width:100%;padding:10px;margin:8px 0;border:1px solid #ccc;border-radius:6px}
+  button{background:#2b3a67;color:white;border:none;padding:12px 20px;border-radius:6px;cursor:pointer;width:100%;font-size:16px}
+  button:hover{background:#1d294d}
+  table{width:100%;border-collapse:collapse;margin-top:10px}
+  th,td{border:1px solid #ddd;padding:10px;text-align:left}
+  th{background:#2b3a67;color:white}
+  tr:nth-child(even){background:#f9f9f9}
+  footer{background:#2b3a67;color:white;text-align:center;padding:15px;margin-top:20px}
+  @media(max-width:600px){.flex{flex-direction:column}}
